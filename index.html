@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Universe â€” The Cricket Galaxy</title>
+    <meta name="description" content="Explore the 10 franchises of the Indian Premier League as planetary systems in a vast cricket universe.">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="space-bg"></div>
+    <canvas id="starfield"></canvas>
+    <header id="ui-header">
+        <h1>IPL UNIVERSE</h1>
+        <p>SELECT A SYSTEM TO EXPLORE</p>
+    </header>
+    <main id="solar-system">
+        <div id="sun-trophy">ðŸ†</div>
+        <div id="orbits-container"></div>
+    </main>
+    <section id="system-detail" class="hidden">
+        <button id="back-to-galaxy">â† BACK TO GALAXY</button>
+        <div class="detail-grid">
+            <div class="planet-display">
+                <div id="detail-planet"></div>
+                <div id="atmosphere-ring"></div>
+                <div id="moons-container"></div>
+            </div>
+            <div class="info-panel">
+                <h2 id="team-name">TEAM NAME</h2>
+                <div class="stat-box">
+                    <span class="stat-label">CHAMPIONSHIPS</span>
+                    <span class="stat-val" id="team-titles">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">CAPTAIN</span>
+                    <span class="stat-val" id="team-captain">Name</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">HOME GROUND</span>
+                    <span class="stat-val" id="team-stadium">Stadium</span>
+                </div>
+                <div id="legacy-text">Team legacy description goes here.</div>
+            </div>
+        </div>
+        <div id="anthem-visualizer">
+        </div>
+    </section>
+    <nav id="team-nav">
+    </nav>
+    <script src="audio-manager.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
